@@ -1,10 +1,14 @@
-# Python-generated files
-__pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
+# Credentials
+profiles.yml
+airflow/.env
+Creds
+.env
+.env.*
+!.env.example
 
-# Virtual environments
-.venv
+# Datasets
+data/*.csv
+
+# Logs
+logs/
+airflow/logs/
