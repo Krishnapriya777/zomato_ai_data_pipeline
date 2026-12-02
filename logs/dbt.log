@@ -1,0 +1,384 @@
+[0m23:02:45.459055 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002040D6179E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002040C4EE6C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002040D6219A0>]}
+
+
+============================== 23:02:45.625251 | 53fee3bb-a140-4923-be54-84ff2ad41194 ==============================
+[0m23:02:45.625251 [info ] [MainThread]: Running with dbt=1.12.7
+[0m23:02:45.625251 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\kkpkp\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt init zomato', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m23:02:46.128962 [debug] [MainThread]: Starter project path: D:\ZOMATO-DATA-PIPELINE\.venv\Lib\site-packages\dbt\include\starter_project
+[0m23:02:46.178113 [info ] [MainThread]: Setting up your profile.
+[0m23:02:54.491477 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m23:02:54.491477 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m23:02:54.491477 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m23:08:25.748139 [info ] [MainThread]: Profile zomato written to C:\Users\kkpkp\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m23:08:25.828210 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m23:08:25.831946 [info ] [MainThread]: dbt version: 1.12.7
+[0m23:08:25.834321 [info ] [MainThread]: python version: 3.12.8
+[0m23:08:25.835646 [info ] [MainThread]: python path: D:\ZOMATO-DATA-PIPELINE\.venv\Scripts\python.exe
+[0m23:08:25.835646 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m23:08:25.987958 [info ] [MainThread]: Using profiles dir at C:\Users\kkpkp\.dbt
+[0m23:08:25.987958 [info ] [MainThread]: Using profiles.yml file at C:\Users\kkpkp\.dbt\profiles.yml
+[0m23:08:25.987958 [info ] [MainThread]: Using dbt_project.yml file at D:\ZOMATO-DATA-PIPELINE\zomato\dbt_project.yml
+[0m23:08:26.012764 [info ] [MainThread]: adapter type: snowflake
+[0m23:08:26.012764 [info ] [MainThread]: adapter version: 1.12.5
+[0m23:08:26.334161 [info ] [MainThread]: Configuration:
+[0m23:08:26.334161 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:08:26.338080 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:08:26.339156 [info ] [MainThread]: Required dependencies:
+[0m23:08:26.341275 [debug] [MainThread]: Executing "git --help"
+[0m23:08:26.424507 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:08:26.424507 [debug] [MainThread]: STDERR: "b''"
+[0m23:08:26.427755 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:08:26.427755 [info ] [MainThread]: Connection:
+[0m23:08:26.427755 [info ] [MainThread]:   account: UQWLCWT-EV29298
+[0m23:08:26.427755 [info ] [MainThread]:   user: KKPKPKP777@GMAIL.COM
+[0m23:08:26.430447 [info ] [MainThread]:   database: ZOMATO
+[0m23:08:26.430447 [info ] [MainThread]:   warehouse: ZOMATO_WH
+[0m23:08:26.430447 [info ] [MainThread]:   role: DBT_ROLE
+[0m23:08:26.430447 [info ] [MainThread]:   schema: STAGING
+[0m23:08:26.430447 [info ] [MainThread]:   authenticator: None
+[0m23:08:26.430447 [info ] [MainThread]:   oauth_client_id: None
+[0m23:08:26.430447 [info ] [MainThread]:   query_tag: None
+[0m23:08:26.434691 [info ] [MainThread]:   client_session_keep_alive: False
+[0m23:08:26.434691 [info ] [MainThread]:   host: None
+[0m23:08:26.436344 [info ] [MainThread]:   port: None
+[0m23:08:26.436922 [info ] [MainThread]:   proxy_host: None
+[0m23:08:26.437935 [info ] [MainThread]:   proxy_port: None
+[0m23:08:26.475994 [info ] [MainThread]:   protocol: None
+[0m23:08:26.479993 [info ] [MainThread]:   connect_retries: 1
+[0m23:08:26.492171 [info ] [MainThread]:   connect_timeout: None
+[0m23:08:26.512047 [info ] [MainThread]:   retry_on_database_errors: False
+[0m23:08:26.512047 [info ] [MainThread]:   retry_all: False
+[0m23:08:26.515717 [info ] [MainThread]:   insecure_mode: False
+[0m23:08:26.515717 [info ] [MainThread]:   reuse_connections: True
+[0m23:08:26.517876 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m23:08:26.517876 [info ] [MainThread]:   workload_identity_provider: None
+[0m23:08:26.517876 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m23:08:26.517876 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m23:08:26.517876 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m23:08:26.883040 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m23:08:26.897629 [debug] [MainThread]: Using snowflake connection "debug"
+[0m23:08:26.900722 [debug] [MainThread]: On debug: select 1 as id
+[0m23:08:26.900722 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:08:27.377778 [error] [MainThread]: Snowflake login failed message=Incorrect username or password was specified. [2f9465f2-98f0-4479-8ce0-03bedf844ddd]
+[0m23:08:27.377778 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m23:08:27.387649 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m23:08:27.577886 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m23:08:27.577886 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:08:27.577886 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  390100 (28000): Failed to login: Login error: Incorrect username or password was specified. [2f9465f2-98f0-4479-8ce0-03bedf844ddd], code: 390100
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m23:08:27.577886 [info ] [MainThread]: Your new dbt project "zomato" was created!
+Initialized new project in D:\ZOMATO-DATA-PIPELINE\zomato\zomato
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m23:08:27.577886 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m23:08:27.577886 [debug] [MainThread]: Command `dbt init` succeeded at 23:08:27.577886 after 342.41 seconds
+[0m23:08:27.577886 [debug] [MainThread]: Connection 'debug' was left open.
+[0m23:08:27.577886 [debug] [MainThread]: On debug: No close available on handle
+[0m23:08:27.577886 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002040C9CBBC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002040E804D70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020410B02210>]}
+[0m23:08:27.577886 [debug] [MainThread]: Flushing usage events
+[0m23:08:29.117701 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:11:50.181773 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015D4F592960>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015D4D298470>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015D4D2FF170>]}
+
+
+============================== 23:11:50.192663 | 0a62b4d6-ad50-49ac-9d22-7786a0531296 ==============================
+[0m23:11:50.192663 [info ] [MainThread]: Running with dbt=1.12.7
+[0m23:11:50.192663 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\kkpkp\\.dbt', 'invocation_command': 'dbt init zomato', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m23:11:50.247798 [info ] [MainThread]: A project called zomato already exists here.
+[0m23:11:50.247798 [debug] [MainThread]: Command `dbt init` succeeded at 23:11:50.247798 after 0.33 seconds
+[0m23:11:50.249812 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015D4F9C2360>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015D512043E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015D4E7C1A90>]}
+[0m23:11:50.249812 [debug] [MainThread]: Flushing usage events
+[0m23:11:51.687809 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:17:14.241705 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002103E41B260>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021040797AA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021040797A10>]}
+
+
+============================== 23:17:14.257555 | e40513eb-e547-4054-9881-75036c9c51ea ==============================
+[0m23:17:14.257555 [info ] [MainThread]: Running with dbt=1.12.7
+[0m23:17:14.257555 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\kkpkp\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init zomato', 'log_path': 'logs'}
+[0m23:17:14.300685 [debug] [MainThread]: Starter project path: D:\ZOMATO-DATA-PIPELINE\.venv\Lib\site-packages\dbt\include\starter_project
+[0m23:17:14.314276 [info ] [MainThread]: Setting up your profile.
+[0m23:17:17.218183 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m23:17:17.218183 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m23:17:17.218183 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m23:21:30.752947 [info ] [MainThread]: Profile zomato written to C:\Users\kkpkp\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m23:21:30.752947 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m23:21:30.752947 [info ] [MainThread]: dbt version: 1.12.7
+[0m23:21:30.766511 [info ] [MainThread]: python version: 3.12.8
+[0m23:21:30.767170 [info ] [MainThread]: python path: D:\ZOMATO-DATA-PIPELINE\.venv\Scripts\python.exe
+[0m23:21:30.767170 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m23:21:30.910098 [info ] [MainThread]: Using profiles dir at C:\Users\kkpkp\.dbt
+[0m23:21:30.910098 [info ] [MainThread]: Using profiles.yml file at C:\Users\kkpkp\.dbt\profiles.yml
+[0m23:21:30.910098 [info ] [MainThread]: Using dbt_project.yml file at D:\ZOMATO-DATA-PIPELINE\zomato\dbt_project.yml
+[0m23:21:30.917599 [info ] [MainThread]: adapter type: snowflake
+[0m23:21:30.917599 [info ] [MainThread]: adapter version: 1.12.5
+[0m23:21:31.126528 [info ] [MainThread]: Configuration:
+[0m23:21:31.134079 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:21:31.134079 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:21:31.134079 [info ] [MainThread]: Required dependencies:
+[0m23:21:31.134079 [debug] [MainThread]: Executing "git --help"
+[0m23:21:31.215954 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:21:31.217969 [debug] [MainThread]: STDERR: "b''"
+[0m23:21:31.217969 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:21:31.217969 [info ] [MainThread]: Connection:
+[0m23:21:31.217969 [info ] [MainThread]:   account: UQWLCWT-EV29298
+[0m23:21:31.217969 [info ] [MainThread]:   user: kkpkpkp777
+[0m23:21:31.222419 [info ] [MainThread]:   database: ZOMATO
+[0m23:21:31.223935 [info ] [MainThread]:   warehouse: ZOMATO_WH
+[0m23:21:31.223935 [info ] [MainThread]:   role: DBT_ROLE
+[0m23:21:31.223935 [info ] [MainThread]:   schema: STAGING
+[0m23:21:31.226808 [info ] [MainThread]:   authenticator: None
+[0m23:21:31.228379 [info ] [MainThread]:   oauth_client_id: None
+[0m23:21:31.229276 [info ] [MainThread]:   query_tag: None
+[0m23:21:31.229792 [info ] [MainThread]:   client_session_keep_alive: False
+[0m23:21:31.229792 [info ] [MainThread]:   host: None
+[0m23:21:31.229792 [info ] [MainThread]:   port: None
+[0m23:21:31.229792 [info ] [MainThread]:   proxy_host: None
+[0m23:21:31.229792 [info ] [MainThread]:   proxy_port: None
+[0m23:21:31.229792 [info ] [MainThread]:   protocol: None
+[0m23:21:31.229792 [info ] [MainThread]:   connect_retries: 1
+[0m23:21:31.237467 [info ] [MainThread]:   connect_timeout: None
+[0m23:21:31.237467 [info ] [MainThread]:   retry_on_database_errors: False
+[0m23:21:31.237467 [info ] [MainThread]:   retry_all: False
+[0m23:21:31.237467 [info ] [MainThread]:   insecure_mode: False
+[0m23:21:31.237467 [info ] [MainThread]:   reuse_connections: True
+[0m23:21:31.242368 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m23:21:31.242368 [info ] [MainThread]:   workload_identity_provider: None
+[0m23:21:31.242368 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m23:21:31.245320 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m23:21:31.247343 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m23:21:31.619344 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m23:21:31.619344 [debug] [MainThread]: Using snowflake connection "debug"
+[0m23:21:31.619344 [debug] [MainThread]: On debug: select 1 as id
+[0m23:21:31.619344 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:21:32.070721 [error] [MainThread]: Snowflake login failed message=Incorrect username or password was specified. [dc6cefc2-2cf9-465f-8ce5-7574c25b4a2a]
+[0m23:21:32.079693 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m23:21:32.079693 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m23:21:32.118067 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m23:21:32.120078 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:21:32.120078 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  390100 (28000): Failed to login: Login error: Incorrect username or password was specified. [dc6cefc2-2cf9-465f-8ce5-7574c25b4a2a], code: 390100
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m23:21:32.120078 [info ] [MainThread]: Your new dbt project "zomato" was created!
+Initialized new project in D:\ZOMATO-DATA-PIPELINE\zomato\zomato
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m23:21:32.123368 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m23:21:32.125892 [debug] [MainThread]: Command `dbt init` succeeded at 23:21:32.125892 after 258.08 seconds
+[0m23:21:32.125892 [debug] [MainThread]: Connection 'debug' was left open.
+[0m23:21:32.125892 [debug] [MainThread]: On debug: No close available on handle
+[0m23:21:32.125892 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002104296FEC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002103EB55A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002103E6AA240>]}
+[0m23:21:32.125892 [debug] [MainThread]: Flushing usage events
+[0m23:21:33.542499 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:32:57.186423 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002492A67D250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002492B689460>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002492D2C6180>]}
+
+
+============================== 23:32:57.186423 | aa902f04-6fe8-4853-8db2-8c132f8a9b0b ==============================
+[0m23:32:57.186423 [info ] [MainThread]: Running with dbt=1.12.7
+[0m23:32:57.198492 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\kkpkp\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init zomato', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m23:32:57.244616 [info ] [MainThread]: A project called zomato already exists here.
+[0m23:32:57.244616 [debug] [MainThread]: Command `dbt init` succeeded at 23:32:57.244616 after 0.30 seconds
+[0m23:32:57.244616 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002492D8F1070>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002492D8F1DC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002492CBAFA40>]}
+[0m23:32:57.244616 [debug] [MainThread]: Flushing usage events
+[0m23:32:58.579179 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:33:20.572866 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FF2851AD80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FF2B02EF60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FF2B02EFF0>]}
+
+
+============================== 23:33:20.585193 | ced859de-8e7a-422e-bb0b-d18e1d7f1d9d ==============================
+[0m23:33:20.585193 [info ] [MainThread]: Running with dbt=1.12.7
+[0m23:33:20.585193 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\kkpkp\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init zomato', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m23:33:20.638503 [debug] [MainThread]: Starter project path: D:\ZOMATO-DATA-PIPELINE\.venv\Lib\site-packages\dbt\include\starter_project
+[0m23:33:20.655468 [info ] [MainThread]: Setting up your profile.
+[0m23:33:26.314110 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m23:33:26.314110 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m23:33:26.314110 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m23:34:23.491600 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+
+[0m23:34:23.497426 [error] [MainThread]: Traceback (most recent call last):
+  File "D:\ZOMATO-DATA-PIPELINE\.venv\Lib\site-packages\dbt\cli\requires.py", line 198, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ZOMATO-DATA-PIPELINE\.venv\Lib\site-packages\dbt\cli\requires.py", line 144, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ZOMATO-DATA-PIPELINE\.venv\Lib\site-packages\dbt\cli\main.py", line 504, in init
+    results = task.run()
+              ^^^^^^^^^^
+  File "D:\ZOMATO-DATA-PIPELINE\.venv\Lib\site-packages\dbt\task\init.py", line 363, in run
+    self.setup_profile(profile_name)
+  File "D:\ZOMATO-DATA-PIPELINE\.venv\Lib\site-packages\dbt\task\init.py", line 265, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+  File "D:\ZOMATO-DATA-PIPELINE\.venv\Lib\site-packages\dbt\task\init.py", line 182, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+  File "D:\ZOMATO-DATA-PIPELINE\.venv\Lib\site-packages\dbt\task\init.py", line 166, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ZOMATO-DATA-PIPELINE\.venv\Lib\site-packages\dbt\task\init.py", line 119, in generate_target_from_input
+    target = self.generate_target_from_input(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ZOMATO-DATA-PIPELINE\.venv\Lib\site-packages\dbt\task\init.py", line 132, in generate_target_from_input
+    target[key] = click.prompt(
+                  ^^^^^^^^^^^^^
+  File "D:\ZOMATO-DATA-PIPELINE\.venv\Lib\site-packages\click\termui.py", line 262, in prompt
+    value = prompt_func(prompt)
+            ^^^^^^^^^^^^^^^^^^^
+  File "D:\ZOMATO-DATA-PIPELINE\.venv\Lib\site-packages\click\termui.py", line 245, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m23:34:23.501718 [debug] [MainThread]: Command `dbt init` failed at 23:34:23.501718 after 63.15 seconds
+[0m23:34:23.503475 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FF2AEBDF40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FF2D8D6330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FF2D617B60>]}
+[0m23:34:23.505829 [debug] [MainThread]: Flushing usage events
+[0m23:34:29.327786 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FF7207B410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FF72079F40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FF71009F40>]}
+
+
+============================== 23:34:29.335427 | 55254419-da5c-49b6-9deb-ddc56d67c4cc ==============================
+[0m23:34:29.335427 [info ] [MainThread]: Running with dbt=1.12.7
+[0m23:34:29.335427 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\kkpkp\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init zomato', 'log_path': 'logs'}
+[0m23:34:29.371008 [info ] [MainThread]: A project called zomato already exists here.
+[0m23:34:29.374658 [debug] [MainThread]: Command `dbt init` succeeded at 23:34:29.374658 after 0.24 seconds
+[0m23:34:29.374658 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FF76073AA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FF743EEDB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FF76032360>]}
+[0m23:34:29.374658 [debug] [MainThread]: Flushing usage events
+[0m23:34:30.769030 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:34:53.419779 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002066B4AE570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002066A61C7A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002066B277020>]}
+
+
+============================== 23:34:53.427838 | c7975aa5-3e7a-4fdf-9e83-88abda8c5b9e ==============================
+[0m23:34:53.427838 [info ] [MainThread]: Running with dbt=1.12.7
+[0m23:34:53.429855 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\kkpkp\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt init zomato', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m23:34:53.490129 [debug] [MainThread]: Starter project path: D:\ZOMATO-DATA-PIPELINE\.venv\Lib\site-packages\dbt\include\starter_project
+[0m23:34:53.506722 [info ] [MainThread]: Setting up your profile.
+[0m23:34:55.776268 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m23:34:55.778281 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m23:34:55.778281 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m23:35:54.782315 [info ] [MainThread]: Profile zomato written to C:\Users\kkpkp\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m23:35:54.796077 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m23:35:54.796077 [info ] [MainThread]: dbt version: 1.12.7
+[0m23:35:54.798025 [info ] [MainThread]: python version: 3.12.8
+[0m23:35:54.798025 [info ] [MainThread]: python path: D:\ZOMATO-DATA-PIPELINE\.venv\Scripts\python.exe
+[0m23:35:54.798025 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m23:35:54.902052 [info ] [MainThread]: Using profiles dir at C:\Users\kkpkp\.dbt
+[0m23:35:54.902052 [info ] [MainThread]: Using profiles.yml file at C:\Users\kkpkp\.dbt\profiles.yml
+[0m23:35:54.902052 [info ] [MainThread]: Using dbt_project.yml file at D:\ZOMATO-DATA-PIPELINE\zomato\dbt_project.yml
+[0m23:35:54.913588 [info ] [MainThread]: adapter type: snowflake
+[0m23:35:54.916499 [info ] [MainThread]: adapter version: 1.12.5
+[0m23:35:55.119616 [info ] [MainThread]: Configuration:
+[0m23:35:55.119616 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:35:55.119616 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:35:55.119616 [info ] [MainThread]: Required dependencies:
+[0m23:35:55.119616 [debug] [MainThread]: Executing "git --help"
+[0m23:35:55.175522 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:35:55.175522 [debug] [MainThread]: STDERR: "b''"
+[0m23:35:55.175522 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:35:55.175522 [info ] [MainThread]: Connection:
+[0m23:35:55.175522 [info ] [MainThread]:   account: UQWLCWT-EV29298
+[0m23:35:55.175522 [info ] [MainThread]:   user: KKPKPKP777@GMAIL.COM
+[0m23:35:55.175522 [info ] [MainThread]:   database: ZOMATO
+[0m23:35:55.175522 [info ] [MainThread]:   warehouse: ZOMATO_WH
+[0m23:35:55.183798 [info ] [MainThread]:   role: DBT_ROLE
+[0m23:35:55.184624 [info ] [MainThread]:   schema: STAGING
+[0m23:35:55.185396 [info ] [MainThread]:   authenticator: None
+[0m23:35:55.185396 [info ] [MainThread]:   oauth_client_id: None
+[0m23:35:55.185396 [info ] [MainThread]:   query_tag: None
+[0m23:35:55.185396 [info ] [MainThread]:   client_session_keep_alive: False
+[0m23:35:55.185396 [info ] [MainThread]:   host: None
+[0m23:35:55.185396 [info ] [MainThread]:   port: None
+[0m23:35:55.185396 [info ] [MainThread]:   proxy_host: None
+[0m23:35:55.185396 [info ] [MainThread]:   proxy_port: None
+[0m23:35:55.192075 [info ] [MainThread]:   protocol: None
+[0m23:35:55.192075 [info ] [MainThread]:   connect_retries: 1
+[0m23:35:55.192075 [info ] [MainThread]:   connect_timeout: None
+[0m23:35:55.192075 [info ] [MainThread]:   retry_on_database_errors: False
+[0m23:35:55.192075 [info ] [MainThread]:   retry_all: False
+[0m23:35:55.192075 [info ] [MainThread]:   insecure_mode: False
+[0m23:35:55.192075 [info ] [MainThread]:   reuse_connections: True
+[0m23:35:55.192075 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m23:35:55.192075 [info ] [MainThread]:   workload_identity_provider: None
+[0m23:35:55.192075 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m23:35:55.201032 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m23:35:55.202412 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m23:35:55.499153 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m23:35:55.502820 [debug] [MainThread]: Using snowflake connection "debug"
+[0m23:35:55.502820 [debug] [MainThread]: On debug: select 1 as id
+[0m23:35:55.502820 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:35:56.326406 [error] [MainThread]: Snowflake login failed message=Role 'DBT_ROLE' specified in the connect string is not granted to this user, or is not permitted for the credentials being used. Contact your local system administrator, or attempt to login with another role, e.g. PUBLIC.
+[0m23:35:56.328414 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m23:35:56.328414 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m23:35:56.365913 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m23:35:56.367923 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:35:56.369372 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  390186 (08001): Failed to login: Login error: Role 'DBT_ROLE' specified in the connect string is not granted to this user, or is not permitted for the credentials being used. Contact your local system administrator, or attempt to login with another role, e.g. PUBLIC., code: 390186
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m23:35:56.369372 [info ] [MainThread]: Your new dbt project "zomato" was created!
+Initialized new project in D:\ZOMATO-DATA-PIPELINE\zomato\zomato
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m23:35:56.369372 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m23:35:56.369372 [debug] [MainThread]: Command `dbt init` succeeded at 23:35:56.369372 after 63.20 seconds
+[0m23:35:56.374562 [debug] [MainThread]: Connection 'debug' was left open.
+[0m23:35:56.374562 [debug] [MainThread]: On debug: No close available on handle
+[0m23:35:56.374562 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002066AEE84D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002066E0A4C50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002066D846C90>]}
+[0m23:35:56.374562 [debug] [MainThread]: Flushing usage events
+[0m23:35:57.680223 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -1,0 +1,13 @@
+
+target/
+dbt_packages/
+logs/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+airflow/.env
+profiles.yml
+Creds
