@@ -114,9 +114,6 @@ def get_connection():
         session_parameters={"STATEMENT_TIMEOUT_IN_SECONDS": 60},
     )
 
-    # Stop the user's other roles from adding privileges to this session
-    conn.cursor().execute("USE SECONDARY ROLES NONE")
-
     return conn
 
 
