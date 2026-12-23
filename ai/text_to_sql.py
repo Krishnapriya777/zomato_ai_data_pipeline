@@ -110,7 +110,7 @@ def get_connection():
         warehouse=os.getenv("SNOWFLAKE_WAREHOUSE"),
         database=os.getenv("SNOWFLAKE_DATABASE"),
         schema="MARTS",
-        role="REPORTER_ROLE",  # SELECT only, see snowflake/reporter_role.sql
+        role="DBT_ROLE",
         session_parameters={"STATEMENT_TIMEOUT_IN_SECONDS": 60},
     )
 
