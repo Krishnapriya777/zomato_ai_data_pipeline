@@ -1,4 +1,3 @@
-
 import os
 import re
 import json
@@ -35,34 +34,39 @@ Tables available in Snowflake.
 Use bare table names, no database or schema prefix.
 
 FCT_ORDERS(
-    order_id, order_date, customer_id, restaurant_id,
-    city, cuisine, payment_method, order_status,
-    is_delivered, sales_amount, discount, delivery_fee,
-    gst, customer_rating, delivery_time_min
+    order_id, order_timestamp, order_date, customer_id, restaurant_id,
+    city, cuisine, payment_method, order_status, is_delivered,
+    items_count, sales_qty, subtotal, discount, delivery_fee, gst,
+    sales_amount, customer_rating, delivery_time_min
 )
 
-DIM_RESTAURANT(
+DIM_RESTAURANTS(
     restaurant_id, restaurant_name, city, cuisine,
-    rating, cost_for_two
+    rating, rating_count, cost_for_two
 )
 
 DIM_CUSTOMER(
-    customer_id, customer_name, age, age_segment,
-    gender, city
+    customer_id, customer_name, age, age_segment, gender,
+    marital_status, occupation, income_band, education, family_size
 )
 
 MART_DAILY_CITY_REVENUE(
-    order_date, city, orders, cancel_rate, gmv, aov
+    order_date, city, orders, delivered_orders, cancel_rate, gmv, aov
 )
 
 MART_RESTAURANT_PERFORMANCE(
     restaurant_id, restaurant_name, city, cuisine,
-    orders, revenue, avg_customer_rating, cancel_rate
+    orders, revenue, avg_customer_rating, avg_delivery_min
 )
 
 MART_DELIVERY_SLA(
     city, order_hour, delivered_orders,
     p50_delivery_min, late_rate
+)
+
+MART_REVIEW_INSIGHTS(
+    city, topic, sentiment_label, reviews,
+    avg_sentiment_score, avg_star_rating, flagged_issues
 )
 
 Note:
@@ -99,15 +103,21 @@ Exact output format:
 @st.cache_resource
 def get_connection():
 
-    return snowflake.connector.connect(
+    conn = snowflake.connector.connect(
         account=os.getenv("SNOWFLAKE_ACCOUNT"),
         user=os.getenv("SNOWFLAKE_USER"),
         password=os.getenv("SNOWFLAKE_PASSWORD"),
         warehouse=os.getenv("SNOWFLAKE_WAREHOUSE"),
         database=os.getenv("SNOWFLAKE_DATABASE"),
         schema="MARTS",
-        role="DBT_ROLE",
+        role="REPORTER_ROLE",  # SELECT only, see snowflake/reporter_role.sql
+        session_parameters={"STATEMENT_TIMEOUT_IN_SECONDS": 60},
     )
+
+    # Stop the user's other roles from adding privileges to this session
+    conn.cursor().execute("USE SECONDARY ROLES NONE")
+
+    return conn
 
 
 # -----------------------------------
