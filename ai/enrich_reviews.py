@@ -1,4 +1,3 @@
-
 import os
 import json
 import snowflake.connector
@@ -10,7 +9,7 @@ load_dotenv()
 
 MODEL = "gemini-3.5-flash-lite"
 
-SAMPLE_N = 5
+SAMPLE_N = int(os.getenv("SAMPLE_N", "5"))
 
 TOPICS = [
     "food quality",
