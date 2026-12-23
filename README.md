@@ -39,7 +39,7 @@ Trigger the `zomato_batch` DAG.
 
 ## Run the apps
 
-Run `snowflake/reporter_role.sql` once, after the marts exist. Put the same variables in a `.env`
+Put the same variables in a `.env`
 file at the project root, plus `SNOWFLAKE_WAREHOUSE`, `SNOWFLAKE_DATABASE` and `SNOWFLAKE_SCHEMA`.
 
 ```bash
@@ -53,4 +53,4 @@ uv run streamlit run ai/rag_chat.py
 - Incremental facts miss late-arriving orders and later status changes
 - Review embeddings are cached in a file and do not refresh
 - LLM labels are not validated or measured for accuracy
-- The SQL keyword filter is basic; the read-only role is the main protection
+- The SQL keyword filter is basic, and `DBT_ROLE` can write to the database
